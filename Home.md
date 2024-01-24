@@ -1,8 +1,15 @@
 Welcome to the HL Kits wiki!
 Kit parts + tutorials
+## Electronics Theory
+* [How does electricity work?](https://www.youtube.com/watch?v=mc979OhitAg)
+* [Physic videos: Electricity](https://www.youtube.com/playlist?list=PLkyBCj4JhHt9dIWsO7GaTU149BkIFbo5y)
+* ITP NYU [Electricity: the Basics](https://itp.nyu.edu/physcomp/lessons/electronics/electricity-the-basics/)
 ## ELEGOO Uno R3
+[Arduino Video Tutorial](https://www.youtube.com/watch?v=fJWR7dBuc18&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
 ## Breadboard
+[Breadboard Tutorial](https://youtu.be/XpMZoR3fgd0?feature=shared&t=448) (watch from 7:27 to 10:28)
 ## Resistors
+[How Resistors Work](https://www.youtube.com/watch?v=DYcLFHgVCn0)
 ## Prototype Shield
 ## Passive Buzzer
 ## Buttons
