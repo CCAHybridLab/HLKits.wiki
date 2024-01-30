@@ -1,6 +1,13 @@
 Welcome to the HL Kits wiki!
 Kit parts + tutorials
+## Online Resources
+* [Adafruit](https://www.adafruit.com/) - electronic parts, documentation, projects, tutorials
+* [Instructables (Circuits)](https://www.instructables.com/circuits/) - projects & tutorials
+* [Last Minute Engineers](https://lastminuteengineers.com/) - projects & tutorials
+* Adding "Arduino" or "DIY Electronics" to the end of any search engine search
+* Youtube!
 ## Electronics Theory
+* [Paper Circuits](https://www.youtube.com/watch?v=ZaTKVjxt_kQ)
 * [How does electricity work?](https://www.youtube.com/watch?v=mc979OhitAg)
 * [Physic videos: Electricity](https://www.youtube.com/playlist?list=PLkyBCj4JhHt9dIWsO7GaTU149BkIFbo5y)
 * ITP NYU [Electricity: the Basics](https://itp.nyu.edu/physcomp/lessons/electronics/electricity-the-basics/)
