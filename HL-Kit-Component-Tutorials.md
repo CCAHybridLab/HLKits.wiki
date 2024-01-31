@@ -11,7 +11,7 @@ Kit parts + tutorials
 * [How does electricity work?](https://www.youtube.com/watch?v=mc979OhitAg)
 * [Physic videos: Electricity](https://www.youtube.com/playlist?list=PLkyBCj4JhHt9dIWsO7GaTU149BkIFbo5y)
 * ITP NYU [Electricity: the Basics](https://itp.nyu.edu/physcomp/lessons/electronics/electricity-the-basics/)
-## ELEGOO Uno R3
+## ELEGOO Uno R3 - START HERE FOR ALL PROGRAMMING
 Paul McWhorter Youtube [Arduino Set Up and Programming](https://www.youtube.com/watch?v=fJWR7dBuc18&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
 ## Breadboard
 * (Quick Overview) Moritz Klein Youtube [How a Breadboard works](https://youtu.be/XpMZoR3fgd0?feature=shared&t=448) (watch from 7:27 to 10:28)
