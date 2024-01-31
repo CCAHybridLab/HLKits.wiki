@@ -7,11 +7,11 @@ Kit parts + tutorials
 * Adding "Arduino" or "DIY Electronics" to the end of any search engine search
 * Youtube!
 ## Electronics Theory
-* [Paper Circuits](https://www.youtube.com/watch?v=ZaTKVjxt_kQ)
+* [Paper Circuits](https://www.youtube.com/watch?v=ZaTKVjxt_kQ) - GREAT PLACE TO START BEFORE ARDUINO
 * [How does electricity work?](https://www.youtube.com/watch?v=mc979OhitAg)
 * [Physic videos: Electricity](https://www.youtube.com/playlist?list=PLkyBCj4JhHt9dIWsO7GaTU149BkIFbo5y)
 * ITP NYU [Electricity: the Basics](https://itp.nyu.edu/physcomp/lessons/electronics/electricity-the-basics/)
-## ELEGOO Uno R3 - START HERE FOR ALL PROGRAMMING
+## ELEGOO Uno R3 - ARDUINO START HERE 
 Paul McWhorter Youtube [Arduino Set Up and Programming](https://www.youtube.com/watch?v=fJWR7dBuc18&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
 ## Breadboard
 * (Quick Overview) Moritz Klein Youtube [How a Breadboard works](https://youtu.be/XpMZoR3fgd0?feature=shared&t=448) (watch from 7:27 to 10:28)
