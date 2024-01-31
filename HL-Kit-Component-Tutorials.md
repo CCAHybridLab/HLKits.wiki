@@ -4,6 +4,7 @@ Kit parts + tutorials
 * [Adafruit](https://www.adafruit.com/) - electronic parts, documentation, projects, tutorials
 * [Instructables (Circuits)](https://www.instructables.com/circuits/) - projects & tutorials
 * [Last Minute Engineers](https://lastminuteengineers.com/) - projects & tutorials
+* [Paul McWhorter Youtube Tutorials](https://www.youtube.com/watch?v=fJWR7dBuc18&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
 * Adding "Arduino" or "DIY Electronics" to the end of any search engine search
 * Youtube!
 ## Electronics Theory
@@ -31,8 +32,10 @@ Kit parts + tutorials
 * (In Depth) Science Buddies Youtube [How Breadboard works](https://www.youtube.com/watch?v=6WReFkfrUIk)
 ## Resistors
 * (Quick Overview) MinuteElectronics Youtube [How do Resistors Work?](https://www.youtube.com/watch?v=JmC4x3lIt34)
+* (In Depth) The Engineering Mindset Youtube [How Resistors Work](https://www.youtube.com/watch?v=DYcLFHgVCn0)
 ## LEDs
-The Engineering Mindset Youtube Tutorial [How Resistors Work](https://www.youtube.com/watch?v=DYcLFHgVCn0)
+* (Quick Overview) [Blinking LED with Arduino](https://www.youtube.com/watch?v=I0ZIrzoI61g)
+* (In Depth) [Blinking LED with Arduino](https://www.youtube.com/watch?v=EJEz6t5SpMw)
 ## Prototype Shield
 [Using a Proto/Perf board](https://www.youtube.com/watch?v=l9Kbr8cPqOE)
 ## Passive Buzzer
