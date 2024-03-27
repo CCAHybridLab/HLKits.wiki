@@ -27,6 +27,7 @@
 * Google anything you can think of and the word “Arduino”
 * One website’s opinion of the [top 40 Arduino Projects](http://hacknmod.com/hack/top-40-arduino-projects-of-the-web/)
 ## Breadboard
+* Sparkfun [Documentation How-To](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all)
 * (Quick Overview) Moritz Klein Youtube [How a Breadboard works](https://youtu.be/XpMZoR3fgd0?feature=shared&t=448) (watch from 7:27 to 10:28)
 * (In Depth) Science Buddies Youtube [How Breadboard works](https://www.youtube.com/watch?v=6WReFkfrUIk)
 ## Resistors
