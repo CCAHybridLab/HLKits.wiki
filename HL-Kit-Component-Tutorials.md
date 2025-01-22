@@ -41,6 +41,8 @@
 ## Passive Buzzer
 Paul McWhorter Youtube [Understanding the Passive Buzzer](https://youtu.be/dHYKRrlPNzM?feature=shared&t=75)
 ## Buttons
+* NOTE: Your kit has 2-pin buttons. You will come across 4-pin buttons in tutorials. These buttons that are electrically the same as the 2-pin buttons where you wire 2 of the 4 legs.
+* [Button Tutorial](https://www.youtube.com/watch?v=VPGRqML_v0w)
 ## RGB LED
 * How to Mechatronics [RGB LED with Arduino](https://howtomechatronics.com/tutorials/arduino/how-to-use-a-rgb-led-with-arduino/)
 * Instructables [RGB LED with Arduino](https://www.instructables.com/How-to-use-an-RGB-LED-Arduino-Tutorial/)
@@ -65,3 +67,8 @@ Last Minute Engineers [Using Accel with Arduino](https://lastminuteengineers.com
 * [UltraSonic library](https://github.com/ErickSimoes/Ultrasonic)
 * Last Minute Engineers [Ultrasonic sensor tutorial](https://lastminuteengineers.com/arduino-sr04-ultrasonic-sensor-tutorial/)
 * How to Mechatronics [Ultrasonic sensor tutorial](https://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/)
+## Electret Microphone Amplifier
+* [Product Info](https://www.adafruit.com/product/1063)
+* [Use Mic to turn on LEDs](https://www.youtube.com/watch?v=bMs5J4bJOD0)
+* [Adafruit Tutorial Mic Audio Visualizer with LED Matrix](https://learn.adafruit.com/piccolo/overview)
+* [Connect Mic to this Amp when using speakers](https://www.adafruit.com/product/987)
