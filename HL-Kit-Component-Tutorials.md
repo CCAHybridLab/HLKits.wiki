@@ -1,4 +1,4 @@
-![Hybrid Lab Kit Contents](https://github.com/CCAHybridLab/HLKits/blob/main/HLKitContents.pdf)
+![Hybrid Lab Kit Contents](https://github.com/CCAHybridLab/HLKits/blob/main/HLKitContents.png)
 ## Online Resources
 * [Adafruit](https://www.adafruit.com/) - electronic parts, documentation, projects, tutorials
 * [Instructables (Circuits)](https://www.instructables.com/circuits/) - projects & tutorials
