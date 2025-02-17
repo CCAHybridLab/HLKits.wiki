@@ -49,7 +49,8 @@ Paul McWhorter Youtube [Understanding the Passive Buzzer](https://youtu.be/dHYKR
 ## LDR (Light Dependent Resistor) Photoresistor
 [How to use a Light Dependent Resistor](http://www.instructables.com/id/How-to-Use-a-Light-Dependent-Resistor-LDR/)
 ## 10k Potentiometer
-Sparkfun Tutorial [Reading Potentiometer Values with Arduino](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-2-reading-a-potentiometer)
+* Automatedo [Potentiometer Explained Video](https://www.youtube.com/watch?v=sWbSeJmUFfw&t=1s)
+* Sparkfun Tutorial [Reading Potentiometer Values with Arduino](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-2-reading-a-potentiometer)
 ## Servo Motor
 Adafruit [Arduino Lesson 14. Servo Motors](https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors/arduino-code-for-knob?view=all)
 ## DHT11 Temp + Humidity
