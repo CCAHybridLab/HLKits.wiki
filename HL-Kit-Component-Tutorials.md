@@ -70,6 +70,7 @@ Last Minute Engineers [Using Accel with Arduino](https://lastminuteengineers.com
 * How to Mechatronics [Ultrasonic sensor tutorial](https://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/)
 ## Electret Microphone Amplifier
 * [Product Info](https://www.adafruit.com/product/1063)
+* [Paul McWhorter Tutorial](https://www.youtube.com/watch?v=dHYKRrlPNzM)
 * [Use Mic to turn on LEDs](https://www.youtube.com/watch?v=bMs5J4bJOD0)
 * [Adafruit Tutorial Mic Audio Visualizer with LED Matrix](https://learn.adafruit.com/piccolo/overview)
 * [Connect Mic to this Amp when using speakers](https://www.adafruit.com/product/987)
