@@ -1,4 +1,5 @@
 ![Hybrid Lab Kit Contents](https://github.com/CCAHybridLab/HLKits/blob/main/HLKitContents.png)
+# Overview
 ## Online Resources
 * [Adafruit](https://www.adafruit.com/) - electronic parts, documentation, projects, tutorials
 * [Instructables (Circuits)](https://www.instructables.com/circuits/) - projects & tutorials
@@ -9,8 +10,9 @@
 ## Electronics Theory
 * [Paper Circuits](https://www.youtube.com/watch?v=ZaTKVjxt_kQ) - GREAT PLACE TO START BEFORE ARDUINO (Get copper tape from Hybrid Lab)
 * [How does electricity work?](https://www.youtube.com/watch?v=mc979OhitAg)
-* [Physic videos: Electricity](https://www.youtube.com/playlist?list=PLkyBCj4JhHt9dIWsO7GaTU149BkIFbo5y)
+* [Physics videos: Electricity](https://www.youtube.com/playlist?list=PLkyBCj4JhHt9dIWsO7GaTU149BkIFbo5y)
 * ITP NYU [Electricity: the Basics](https://itp.nyu.edu/physcomp/lessons/electronics/electricity-the-basics/)
+# Kit Item Resources
 ## ELEGOO Uno R3 - ARDUINO START HERE 
 * Paul McWhorter Youtube [Arduino Set Up and Programming](https://www.youtube.com/watch?v=fJWR7dBuc18&list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
 * What is Arduino? [Arduino Introduction](https://www.arduino.cc/en/Guide/Introduction)
