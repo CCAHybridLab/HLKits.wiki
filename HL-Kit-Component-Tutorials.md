@@ -74,3 +74,14 @@ Last Minute Engineers [Using Accel with Arduino](https://lastminuteengineers.com
 * [Use Mic to turn on LEDs](https://www.youtube.com/watch?v=bMs5J4bJOD0)
 * [Adafruit Tutorial Mic Audio Visualizer with LED Matrix](https://learn.adafruit.com/piccolo/overview)
 * [Connect Mic to this Amp when using speakers](https://www.adafruit.com/product/987)
+
+# MDES Prototyping Kit Additions
+## Adafruit ESP32 Feather V2
+* [Product Info](https://www.adafruit.com/product/5400)
+## Pulse Sensor Amped (Heartbeat)
+* [Product Info](https://www.adafruit.com/product/1093)
+## Adafruit 9-DOF LSM9DS1 - motion/direction/orientation
+* [Product Info](https://www.adafruit.com/product/4634)
+- Accelerometer range is ±2/±4/±8/±16 g
+- Magnetometer range is ±4/±8/±12/±16 gauss
+- Gyroscope range is ±245/±500/±2000 dps ranges.
